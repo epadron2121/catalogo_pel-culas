@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "480214696302",
+    "project_id": "ldsw-unidad3",
+    "storage_bucket": "ldsw-unidad3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480214696302:android:286f3cf73d1c74e110817f",
+        "android_client_info": {
+          "package_name": "com.example.catalogo_peliculas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUYzVyAspV4NTU1en8Zu7B4WqGnZBN6BQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480214696302:android:100aa4c1b3ee84cf10817f",
+        "android_client_info": {
+          "package_name": "com.example.ldsw_home_screen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUYzVyAspV4NTU1en8Zu7B4WqGnZBN6BQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
